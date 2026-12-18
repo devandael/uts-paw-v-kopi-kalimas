@@ -119,3 +119,12 @@ summary{display:flex;align-items:center;min-height:2.75rem;font-weight:600;curso
   .card{transition:none}
   html{scroll-behavior:auto}
 }
+
+/* JavaScript & DOM: elemen yang dibuat atau diubah oleh js/script.js */
+.greeting{margin-bottom:var(--space-1);font-weight:600;color:var(--c-primary)}
+.filter-bar{display:flex;flex-wrap:wrap;gap:var(--space-2);align-items:center;margin-bottom:var(--space-2)}
+.filter-bar .form-control,.filter-bar .form-select{width:auto;max-width:16rem}
+.field-error{margin-top:.25rem;font-size:.875rem;font-weight:600;color:var(--c-danger)}
+.status-buka{margin:var(--space-2) 0}
+.badge-buka{background:var(--c-primary);color:var(--c-on-primary)}
+.badge-tutup{background:var(--c-danger);color:var(--c-bg)}
