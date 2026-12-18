@@ -8,7 +8,7 @@
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link href="css/style.css" rel="stylesheet">
 </head>
-<body>
+<body data-halaman="index">
 <a class="skip-link" href="#konten">Lewati ke konten utama</a>
 <header class="site-header">
 <nav class="navbar navbar-expand-md" aria-label="Navigasi utama">
@@ -56,9 +56,9 @@
 <div class="col-md-6"><blockquote class="card card-body h-100"><p>“Reservasi online-nya jelas. Sampai di sana meja sudah siap.”</p><footer>Dimas, pekerja lepas</footer></blockquote></div>
 </div>
 <div class="row row-cols-3 g-3 text-center mt-3">
-<div class="col"><p class="stat">4,8</p><p>rating rata-rata</p></div>
-<div class="col"><p class="stat">120+</p><p>cangkir per hari</p></div>
-<div class="col"><p class="stat">12</p><p>meja tersedia</p></div>
+<div class="col"><p class="stat" data-target="4.8" data-desimal="1">4,8</p><p>rating rata-rata</p></div>
+<div class="col"><p class="stat" data-target="120" data-akhiran="+">120+</p><p>cangkir per hari</p></div>
+<div class="col"><p class="stat" data-target="12">12</p><p>meja tersedia</p></div>
 </div>
 </section>
 <section class="container section">
@@ -76,5 +76,6 @@
 </div>
 </footer>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
 </body>
 </html>
