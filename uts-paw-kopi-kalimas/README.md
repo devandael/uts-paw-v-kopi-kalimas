@@ -2,7 +2,7 @@
 
 Situs multihalaman untuk kedai kopi fiktif **Kopi Kalimas** (sub-tema 1: Kedai kopi / warung makan). Framework: **Bootstrap 5.3.3 (CDN)**. Tanpa JavaScript buatan sendiri.
 
-Situs: `https://<akun>.github.io/uts-paw-<kelas>-kopi-kalimas/`
+Situs: `https://devandael.github.io/uts-paw-v-kopi-kalimas/`
 
 ## Anggota & pembagian halaman
 | NPM | Nama | Akun GitHub | Halaman |
